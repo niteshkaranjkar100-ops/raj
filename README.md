@@ -1,4 +1,4 @@
 # raj
 this is my first git
-/n
+\n
 this is use full
